@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Vinayak Kumar Sharma 👋
 
-<!--
-**vinayakxrma/vinayakxrma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Founder, Bharat1 AI**
 
-Here are some ideas to get you started:
+Class 10 student from Hamirpur, Himachal Pradesh, India, building Bharat1 AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Bharat1 AI
+
+Bharat1 AI is my AI project, built to explore how artificial intelligence can help students and people in India learn, create, and solve everyday problems.
+
+- 🌐 Website: https://bharatoneai.base44.app/
+- 📸 Instagram: [@vinayakxrma](https://www.instagram.com/vinayakxrma/)
+- 📍 Location: Hamirpur, Himachal Pradesh, India
+- 🎓 Class 10
+
+## Connect with me
+
+- GitHub: [@vinayakxrma](https://github.com/vinayakxrma)
+- Instagram: [@vinayakxrma](https://www.instagram.com/vinayakxrma/)
+- Website: [Bharat1 AI](https://bharatoneai.base44.app/)
