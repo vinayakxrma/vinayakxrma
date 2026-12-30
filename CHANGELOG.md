@@ -24,3 +24,10 @@
 - Competitions status: PW IOI result expected 9 Jan; Mesa on 14 Jan; Blue Ocean pitch on 21 Feb 2027; Embarko deadline 31 Dec, decision pending.
 - Honest status: BHARAT ONE is built alone by Vinayak Sharma, a Class 10 student from Hamirpur. It is not a government or official app. Never enter OTP, Aadhaar, PAN, or bank details.
 - App: https://bharatoneai.base44.app/
+
+- Embarko update: BHARAT ONE AI by Vinayak Sharma, a Class 10 student, is at rank 108 with 265 points.
+- Embarko app: https://bharatonedemo.embarko.app/
+- Video: https://youtube.com/shorts/daPYFw-5bFg
+- Embarko challenge referral: https://embarko.ai/challenge?cref=VINAYACG4
+- Quora post: https://www.quora.com/profile/Vinayak-Sharma-1498/BHARAT-ONE-AI-Embarko-update-I-am-Vinayak-Sharma-a-Class-10-student-My-BHARAT-ONE-AI-project-is-currently-at-rank-1
+- Honest status: BHARAT ONE AI is a student-built project. It is not a government app and not an official government service.
