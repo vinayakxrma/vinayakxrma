@@ -1,5 +1,12 @@
 # BHARAT ONE — Changelog
 
+## 31 Dec 2026
+
+- Year-end note: daily safety content continued with unique posts for DEV.to, Medium, and Hashnode.
+- Embarko entry was submitted on 30 Dec with demo copy at bharatonedemo.embarko.app; the real app is unchanged at https://bharatoneai.base44.app/
+- PW IOI result is awaited on 9 Jan; the submission was not edited.
+- Honest status: BHARAT ONE is built alone by Vinayak Sharma, a Class 10 student. It is not a government or official app. Never enter OTP, Aadhaar, PAN, or bank details. No fake users, downloads, or awards are claimed.
+
 ## 28 Dec 2026
 
 - Daily public updates started across DEV.to, Medium, Hashnode, Quora, and X.
@@ -7,14 +14,12 @@
 - Honest status: early pilot, built alone by Vinayak Sharma, a Class 10 student. BHARAT ONE is not a government or official app. Never enter OTP, Aadhaar, PAN, or bank details.
 - App: https://bharatoneai.base44.app/
 
-
 ## 29 Dec 2026
 
 - Published a safety checklist for students on recognising fake scholarship and scheme messages before clicking.
 - Published design notes on building for low-end phones: big buttons, few steps, simple Hinglish labels, guest mode without login, and light pages.
 - Honest status: BHARAT ONE is built alone by Vinayak Sharma, a Class 10 student. It is not a government or official app. Never enter OTP, Aadhaar, PAN, or bank details.
 - App: https://bharatoneai.base44.app/
-
 
 ## 30 Dec 2026
 
