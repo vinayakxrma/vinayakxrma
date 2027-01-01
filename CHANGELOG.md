@@ -1,5 +1,6 @@
 # BHARAT ONE — Changelog
 
+
 ## 31 Dec 2026
 
 - Year-end note: daily safety content continued with unique posts for DEV.to, Medium, and Hashnode.
@@ -36,3 +37,11 @@
 - Embarko challenge referral: https://embarko.ai/challenge?cref=VINAYACG4
 - Quora post: https://www.quora.com/profile/Vinayak-Sharma-1498/BHARAT-ONE-AI-Embarko-update-I-am-Vinayak-Sharma-a-Class-10-student-My-BHARAT-ONE-AI-project-is-currently-at-rank-1
 - Honest status: BHARAT ONE AI is a student-built project. It is not a government app and not an official government service.
+
+## 1 Jan 2027
+
+- Launch: approved edits went live today — Kavach DEMO at /kavach (clearly labelled demo/awareness with an 11-item permission guide, not real scanning, never "100% Protected") and Screenshot & QR Scanner at /scan, plus a scroll-craft style update.
+- Scanner honesty: paste-text test verified High Risk this morning; real screenshot/QR image upload is not yet file-tested — users can try it and report. Crop or hide OTP, balance, and personal details before sharing any screenshot.
+- Also live: Scam Detector, Scheme Finder (61 schemes), and guest mode.
+- Honest status: BHARAT ONE is built alone by Vinayak Sharma, a Class 10 student. It is not a government or official app. Never enter OTP, Aadhaar, PAN, or bank details anywhere.
+- App: https://bharatoneai.base44.app/
