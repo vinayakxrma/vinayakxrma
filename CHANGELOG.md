@@ -45,3 +45,13 @@
 - Also live: Scam Detector, Scheme Finder (61 schemes), and guest mode.
 - Honest status: BHARAT ONE is built alone by Vinayak Sharma, a Class 10 student. It is not a government or official app. Never enter OTP, Aadhaar, PAN, or bank details anywhere.
 - App: https://bharatoneai.base44.app/
+
+
+## 2 Jan 2027
+
+- Verified live: the 1 Jan Kavach DEMO (clearly labelled demo + permission guide, not real scanning) and Screenshot & QR Scanner launch are live; Scam Detector, Scheme Finder (61 schemes), and guest mode remain live.
+- Still pending: real screenshot/QR image upload is not yet file-tested — only the paste-text test is verified, so image scanning is not claimed as fully tested.
+- Daily posting continues with unique posts per platform (DEV.to, Medium, Hashnode, Quora; X attempted).
+- Competitions: results awaited — Embarko and PW IOI (9 Jan).
+- Honest status: BHARAT ONE is built alone by Vinayak Sharma, a Class 10 student from Hamirpur, Himachal Pradesh. It is not a government or official app. Never enter OTP, Aadhaar, PAN, or bank details anywhere.
+- App: https://bharatoneai.base44.app/
